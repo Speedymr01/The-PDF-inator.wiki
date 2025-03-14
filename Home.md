@@ -1,4 +1,4 @@
-#Welcome to the pdf-consolidator wiki!
+# Welcome to the pdf-consolidator wiki!
 
 # PDF Consolidator
 
